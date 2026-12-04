@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_monorepo_plugin",
+  "package": "mkdocs-monorepo-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_monorepo_plugin — مكتبة mkdocs_monorepo_plugin للغة APL للغة APL",
+  "description": "مكتبة mkdocs_monorepo_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_monorepo_plugin.",
+  "entry": "mkdocs_monorepo_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-monorepo-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_monorepo_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_monorepo_plugin"
+}
